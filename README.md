@@ -1,5 +1,5 @@
 # Ex. No: 12 – Packet Tracer: Use Ping and Traceroute to Test Network Connectivity
-# Date: ______________________
+# Date: 10.12.2026
 ________________________________________<br>
 # Objective
 To test and restore IPv4 and IPv6 network connectivity using diagnostic commands (ping and tracert), identify faults, and verify proper routing between end devices in a dual-stack (IPv4 + IPv6) topology.<br>
@@ -17,6 +17,8 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 ↔ R3 with PCs PC1–PC4 connected.)<br>
+<img width="1711" height="737" alt="image" src="https://github.com/user-attachments/assets/02e8ed28-6e59-4c16-b43c-977d481892c2" />
+
 ________________________________________<br>
 Addressing Table<br>
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -119,8 +121,24 @@ show ipv6 interface brief	Verify IPv6 interface status<br>
 ________________________________________
 # Output (Attach Screenshots)
 • Command outputs (ipconfig, ipv6config, ping, tracert) for PCs.<br>
+<img width="1895" height="808" alt="image" src="https://github.com/user-attachments/assets/4c421656-dc62-45a0-8039-3d50e461b8d2" />
+<img width="1898" height="701" alt="image" src="https://github.com/user-attachments/assets/43925696-272c-4375-8fe0-a19f8fb0afb8" />
+<img width="1916" height="820" alt="image" src="https://github.com/user-attachments/assets/8d6d5c30-1706-4458-bf15-908ff8228f7b" />
+<img width="1908" height="771" alt="image" src="https://github.com/user-attachments/assets/506dc28b-a6f3-4e99-9fdf-7b0a9fa020da" />
+<img width="672" height="712" alt="image" src="https://github.com/user-attachments/assets/5978815d-1fd5-4b73-bf67-2fce4f1bcf0b" />
+<img width="667" height="747" alt="image" src="https://github.com/user-attachments/assets/8dba5508-604f-4131-822f-a6e96feec3ea" />
+
 • Router interface and routing tables.<br>
+<img width="1911" height="786" alt="image" src="https://github.com/user-attachments/assets/2849f651-bda7-4ca3-b053-858143b40eff" />
+<img width="1912" height="822" alt="image" src="https://github.com/user-attachments/assets/6ecc9f2d-07b2-4b73-8cad-9e50f2610999" />
+<img width="1895" height="581" alt="image" src="https://github.com/user-attachments/assets/012c4dbe-d62a-437b-87fa-3295325dd491" />
+<img width="652" height="537" alt="image" src="https://github.com/user-attachments/assets/f27c74b2-0cbf-43e7-9968-d3ee6690e1a0" />
+
 • Successful ping results after fixes.<br>
+
+<img width="1917" height="838" alt="image" src="https://github.com/user-attachments/assets/563eaf60-704e-4913-ba2b-c574ea110524" />
+<img width="1897" height="922" alt="image" src="https://github.com/user-attachments/assets/5a246633-f8dc-43b2-9589-6e79b00f6bf2" />
+
 ________________________________________<br>
 # Result
 IPv4 and IPv6 connectivity issues were diagnosed and resolved using ping and tracert commands. Routers and PCs achieved full dual-stack communication after correcting configuration errors, confirming network restoration and routing accuracy.<br>
